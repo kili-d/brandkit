@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Guidelines"
+  short_description: "Write and apply brand usage rules"
+  default_prompt: "Use $brand-guidelines to formalize this identity into clear brand rules and artifact styling."

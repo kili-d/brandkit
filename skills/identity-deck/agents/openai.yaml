@@ -1,0 +1,4 @@
+interface:
+  display_name: "Identity Deck"
+  short_description: "Build strategic identity presentations"
+  default_prompt: "Use $identity-deck to build a polished brand identity presentation from this concept and system."

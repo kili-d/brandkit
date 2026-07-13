@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Concept"
+  short_description: "Bootstrap strategic brand concepts"
+  default_prompt: "Use $brand-concept to turn this name into a complete strategic brand concept."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design System"
+  short_description: "Create identity and UI system specs"
+  default_prompt: "Use $design-system to turn this brand concept into a practical visual and interface system."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo System"
+  short_description: "Explore and refine logo systems"
+  default_prompt: "Use $logo-system to explore, compare, and refine a logo system for this brand."

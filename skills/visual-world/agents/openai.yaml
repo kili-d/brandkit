@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual World"
+  short_description: "Art-direct brand worlds and mockups"
+  default_prompt: "Use $visual-world to create cinematic brand-kit boards and mockup directions for this system."
